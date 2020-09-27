@@ -2,7 +2,7 @@
 
 `[1-9]{1,3}\.` `[1-9]{1,3}\.` `[1-9]{1,3}\.` `[1-9]{1,3}\.` `0/ [0-9]{1,2} <- For each octet of an IP address and CIDR notation
 
-Actual expression appearance `[1-9]{1,3}\.[1-9]{1,3}\.[1-9]{1,3}\.[1-9]{1,3}\.0/[0-9]{1,2}`
+Actual expression command appearance `egrep [1-9]{1,3}\.[1-9]{1,3}\.[1-9]{1,3}\.[1-9]{1,3}\.0/[0-9]{1,2}`
 
 [1-9] defines the character range (in this case 1-9). {1,3} defines the sequence length (in this case, between 1 and 3). The `\.` defines you are searching for a period (non-meta character).
 
