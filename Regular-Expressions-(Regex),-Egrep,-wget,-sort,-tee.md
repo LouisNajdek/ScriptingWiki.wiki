@@ -24,7 +24,7 @@ egrep (extended grep) is more useful for regex.
 
 '| sort -u' Piping an egrep command into sort -u prints only the unique values.
 
-`| tee file.txt` Pipes results into a text file (in this case, file.txt)
+`| tee file.txt` Pipes results into a text file (in this case, file.txt). -a when used with tee is used to append to a file as opposed to writing over the file.
 
 ### wget
 
