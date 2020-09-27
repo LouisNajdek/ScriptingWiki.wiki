@@ -1,3 +1,13 @@
+### Searching with regular expressions in Week 4 Lab
+
+`[1-9]{1,3}\.` `[1-9]{1,3}\.` `[1-9]{1,3}\.` `[1-9]{1,3}\.` `0/ [0-9]{1,2} <- For each octet of an IP address and CIDR notation
+
+Actual expression appearance `[1-9]{1,3}\.[1-9]{1,3}\.[1-9]{1,3}\.[1-9]{1,3}\.0/[0-9]{1,2}`
+
+[1-9] defines the character range (in this case 1-9). {1,3} defines the sequence length (in this case, between 1 and 3). The `\.` defines you are searching for a period (non-meta character).
+
+
+
 ### `.` Character
 
 The `.` meta-character is used to represent a wildcard, so it will fit in for any character in the expression. For example, if you are searching a file for words with the letter "b" and any character after, you'd search for `'b.'` . If you want to find words with a "b" but ones that are more than two characters, you'd search `b..`, which would then remove any results with only one wildcard character that exists. To search for the actual character for a period (not a meta-character), you would need to do backslash followed by a period = `\.`
