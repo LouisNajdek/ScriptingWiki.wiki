@@ -16,6 +16,10 @@ The `.` meta-character is used to represent a wildcard, so it will fit in for an
 
 egrep (extended grep) is more useful for regex.
 
+**RELEVANT OPTIONS** 
+
+*  `-o, --only-matching` Prints only the matched (non-empty) parts of a matching line, with each such part on a separate output line.
+
 ### wget
 
 wget retrieves the content of web pages. Example `wget https://examplewebsite.net/webpage`
