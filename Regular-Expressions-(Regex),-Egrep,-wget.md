@@ -20,6 +20,10 @@ egrep (extended grep) is more useful for regex.
 
 *  `-o, --only-matching` Prints only the matched (non-empty) parts of a matching line, with each such part on a separate output line.
 
+**Helpful Organization Commands**
+
+'| sort -u' Piping an egrep command into sort -u prints only the unique values.
+
 ### wget
 
 wget retrieves the content of web pages. Example `wget https://examplewebsite.net/webpage`
