@@ -24,6 +24,8 @@ egrep (extended grep) is more useful for regex.
 
 '| sort -u' Piping an egrep command into sort -u prints only the unique values.
 
+`| tee file.txt` Pipes results into a text file (in this case, file.txt)
+
 ### wget
 
 wget retrieves the content of web pages. Example `wget https://examplewebsite.net/webpage`
