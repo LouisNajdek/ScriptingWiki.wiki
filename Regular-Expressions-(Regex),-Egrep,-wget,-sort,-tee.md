@@ -25,8 +25,9 @@ egrep (extended grep) is more useful for regex.
 
 *  `-o, --only-matching` Prints only the matched (non-empty) parts of a matching line, with each such part on a separate output line.
 
-* The `^` will search only for lines that start with what is searched*
+* The `^` will search only for lines that start with what is searched. Should be inside the quotes*
 
+* `-v` Performs an inverse search, will show all lines that DO NOT contain what is in quotes. *
 
 ***
 
