@@ -5,3 +5,6 @@ Export-Csv -Path "C:\users\Louis\Desktop\myProcesses.csv"  -NoTypeInformation
 
 `ps | where { $_.ProcessName -eq "Discord" } | select ProcessName, ID, Path` - `ps` = Alias of Get-Process
 
+`Update-Help`
+
+`Get-Help Start-Process -examples`
