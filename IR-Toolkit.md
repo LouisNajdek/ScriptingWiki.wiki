@@ -1,0 +1,1 @@
+Get-WmiObject -Class Win32_service | select Name, PathName, ProcessId - Good for viewing paths of services to make sure they are correct/not malicious, since names can be modified
