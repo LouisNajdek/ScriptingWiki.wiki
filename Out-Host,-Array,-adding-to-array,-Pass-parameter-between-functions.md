@@ -29,3 +29,12 @@ View array index - `$arrLog[0]`
 # Concatenating Variables + Strings to proper format
 
 $theLog = "^@{Log=" + $logToSearch + "}$"
+
+### Pass parameter
+
+Format = `function youre sending parameter` `-NameOfParameter` `Value`
+
+Example: 
+
+`newFunction -newParameter $ValueofParameter`
+
