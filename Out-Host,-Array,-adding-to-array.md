@@ -2,7 +2,7 @@ Out-Host - prints to console
 
 Array initialize - `$arrLog = a()`     - $arrLog = variable array is being initiliazed as
 
-Add to array 
+# Add to array 
 
 `foreach ($tempLog in $theLogs) {`
 
