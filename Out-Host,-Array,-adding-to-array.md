@@ -24,3 +24,8 @@ View array index - `$arrLog[0]`
     }
 
 `^` = Start at beginning of line, `[qQ]` checks for lower and uppercase Q, `$` means another life. 
+
+
+# Concatenating Variables + Strings to proper format
+
+$theLog = "^@{Log=" + $logToSearch + "}$"
