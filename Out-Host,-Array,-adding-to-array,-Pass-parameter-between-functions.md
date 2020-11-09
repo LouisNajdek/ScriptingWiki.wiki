@@ -38,3 +38,4 @@ Example:
 
 `newFunction -newParameter $ValueofParameter`
 
+` Param([string]$logToSearch)` - Adds to _global_ scope
