@@ -12,3 +12,5 @@ Add to array
     `$arrLog += $tempLog`
 
    ` }`
+
+View array index - `$arrLog[0]`
