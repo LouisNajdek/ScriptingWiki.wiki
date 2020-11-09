@@ -14,3 +14,13 @@ Add to array
    ` }`
 
 View array index - `$arrLog[0]`
+
+# Check if the user wants to quit
+    if ($readLog -match "^[qQ]$") {
+
+        # Stop executing and close
+        break
+
+    }
+
+`^` = Start at beginning of line, `[qQ]` checks for lower and uppercase Q, `$` means another life. 
